@@ -1,0 +1,15 @@
+{
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1.0",
+  "minimumSupportedVersionCode": 1,
+  "apkUrl": "musiq-v1.1.0.apk",
+  "fileSize": 8107009,
+  "sha256": "7084887b6486e078dcf614a552c021d167387e70383d2b3fab73454f1e5e297b",
+  "releaseDate": "2026-11-28",
+  "releaseNotes": [
+    "In-app updates: MUSIQ now finds and installs new versions from inside the app",
+    "Every update download is verified against its SHA-256 checksum",
+    "Interface, performance and stability improvements"
+  ],
+  "forceUpdate": false
+}
